@@ -1,6 +1,6 @@
 # SentiStream 🌊
 
-Real-time social media sentiment and trend analytics pipeline.
+**Real-time social media sentiment and trend analytics pipeline.**
 
 SentiStream reads the live public post stream of [Bluesky](https://bsky.app), pushes it through Apache Kafka, scores the sentiment of every post, stores everything in PostgreSQL, detects trending topics and sudden spikes, and shows it all on an auto-refreshing Streamlit dashboard.
 
